@@ -1,0 +1,171 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#0f0f1a,#050509);
+  color:white;
+}
+
+section{
+  padding:80px 10%;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+/* NAVBAR */
+nav{
+  position:sticky;
+  top:0;
+  background:#000000aa;
+  backdrop-filter:blur(10px);
+  display:flex;
+  justify-content:space-between;
+  padding:15px 10%;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding-top:120px;
+}
+
+.hero-box{
+  padding:40px;
+  border-radius:20px;
+  border:2px solid transparent;
+  background:linear-gradient(#0f0f1a,#0f0f1a) padding-box,
+  linear-gradient(45deg,#00f5ff,#8a2be2) border-box;
+  animation:borderGlow 4s linear infinite;
+}
+
+@keyframes borderGlow{
+  0%{filter:hue-rotate(0deg);}
+  100%{filter:hue-rotate(360deg);}
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background:#00f5ff;
+  color:black;
+  border-radius:25px;
+  text-decoration:none;
+}
+
+/* ABOUT */
+.about-text{
+  text-align:center;
+  max-width:700px;
+  margin:auto;
+}
+
+/* SKILLS */
+.skills{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:20px;
+}
+
+.skill{
+  padding:20px;
+  text-align:center;
+  background:#111;
+  border-radius:10px;
+  transition:.3s;
+}
+
+.skill:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 15px #00f5ff;
+}
+
+/* EDUCATION */
+.edu{
+  text-align:center;
+  line-height:2;
+}
+
+/* CERTIFICATES */
+.cert{
+  background:#111;
+  padding:15px;
+  margin:10px 0;
+  border-radius:10px;
+}
+
+/* CONTACT */
+form{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+}
+
+input,textarea{
+  margin:10px 0;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+}
+
+button{
+  padding:12px;
+  background:#00f5ff;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+.socials{
+  text-align:center;
+  margin-top:20px;
+}
+
+.socials a{
+  margin:0 10px;
+  color:#00f5ff;
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+  background:#000;
+}
+
+/* SCROLL REVEAL */
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav{
+    flex-direction:column;
+    align-items:center;
+  }
+}
